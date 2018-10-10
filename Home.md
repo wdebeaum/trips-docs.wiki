@@ -7,7 +7,7 @@ Work in progress!
 ## Using Texttagger
 See TextTagger documentation at `src/TextTagger/docs/README.xhtml` in any TRIPS checkout.
 
-## [Using and Customizing the Parser](UsingAndCustomizingTheParser)
+## [Using and Customizing the Parser](Parsing)
 
 ## [Using TRIPS for Information Extraction](InformationExtraction)
 
