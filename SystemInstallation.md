@@ -60,6 +60,12 @@ The [TextTagger README's Installation section](http://trips.ihmc.us/TextTagger/d
     make
     make install
 
+You can use configure options to let the TRIPS build system know where specific prerequisites are installed on your system, but if they are in the standard locations usually configure will find them on its own. In particular, SBCL's executable is often not called `lisp` but rather `sbcl`, so you may have to run `./configure --with-lisp=sbcl`.
+
+You can list all configure options by running `./configure --help=recursive` in `$TRIPS_BASE/src/`.
+
+Note that each time you run configure for real (i.e. not with `--help`) it will overwrite the previous configuration, so if you want to keep the options you passed it before, you need to pass them in again. Also, if you ran `make` with a previous configuration, you may want to run `make clean` before your next `make`, to avoid mixing different configurations.
+
 ## Run
 
     $TRIPS_BASE/bin/trips-$TRIPS_SYSTEM [options]
