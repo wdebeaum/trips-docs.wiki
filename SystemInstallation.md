@@ -38,7 +38,20 @@ You can only do this if you have an account on our CVS server. `$USER` is the us
 
 ## Install Prerequisites
 
-Which prerequisites you need depends on the specific system you want to install.
+Which prerequisites you need depends on the specific system you want to install. But in general you will at least need a Lisp implementation (we tend to use [SBCL](http://www.sbcl.org/) 1.2+) as well as Java (1.7+), Perl, and some other relatively standard development tools. If you're on a Mac, I think XCode gets you most of this.
+
+If you use SBCL, you need to make sure it has multithreading support (the pre-built binaries don't). On the Mac, an easy way to do this is through ​[MacPorts](http://www.macports.org/), using this command:
+
+    sudo port install sbcl +threads
+
+TRIPS systems also commonly require [WordNet](http://wordnet.princeton.edu/) 3.0, which you can download from:
+
+ - [http://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.bz2](http://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.bz2)
+ - [http://wordnetcode.princeton.edu/glosstag-files/WordNet-3.0-glosstag.tar.bz2](http://wordnetcode.princeton.edu/glosstag-files/WordNet-3.0-glosstag.tar.bz2)
+
+If you got TRIPS from CVS, get the first one; if you got TRIPS from github, get both. You should unpack these in `/usr/local/share/wordnet/` (creating the directory if necessary). They both contain a `WordNet-3.0/` directory, so after unpacking you should have the directory `/usr/local/share/wordnet/WordNet-3.0/`.
+
+The [TextTagger README's Installation section](http://trips.ihmc.us/TextTagger/docs/README.xhtml#sec-2.) has information on installing most other possible prerequisites. You almost certainly do not need all of these; each TRIPS system uses only a subset.
 
 ## Build
 
