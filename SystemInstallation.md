@@ -6,7 +6,9 @@ See also notes for some specific TRIPS systems:
 
 See also instructions for installing TRIPS using in a virtual machine using the following command:
 
-```git clone http://github.com/mrmechko/vagrant-trips && cd vagrant-trips && vagrant up```
+```
+git clone http://github.com/mrmechko/vagrant-trips && cd vagrant-trips && vagrant up
+```
 
 [TRIPS STEP System Vagrant Machine](http://github.com/mrmechko/vagrant-trips)
 
