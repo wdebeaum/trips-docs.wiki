@@ -68,4 +68,28 @@ Note that each time you run configure for real (i.e. not with `--help`) it will 
 
 ## Run
 
+To run the system:
+
     $TRIPS_BASE/bin/trips-$TRIPS_SYSTEM [options]
+
+This will create a new timestamped log directory under the current directory each time you run it, so you may wish to create a `logs` directory and always run TRIPS from there, e.g.:
+
+    cd $TRIPS_BASE/
+    mkdir logs
+    cd logs
+    ../bin/trips-$TRIPS_SYSTEM [options]
+    # the above creates logs in a directory like $TRIPS_BASE/logs/20181011T1642/
+    # ...3 minutes later:
+    ../bin/trips-$TRIPS_SYSTEM [options]
+    # creates a directory like $TRIPS_BASE/logs/20181011T1645/
+
+To run with a Lisp REPL, you must run the Lisp and non-Lisp parts of the system separately. To run the non-lisp parts, use the `-nolisp` option:
+
+    $TRIPS_BASE/bin/trips-$TRIPS_SYSTEM -nolisp
+
+To run the Lisp parts, load the relevant `test.lisp` into Lisp and call `(run)`. With SBCL, you can do this from the command line like this:
+
+    cd $TRIPS_BASE/src/Systems/$TRIPS_SYSTEM/
+    sbcl --load test --eval '(run)'
+
+Depending on the system, you may also need to increase Lisp's heap size; insert the `--dynamic-space-size=4096` option after `sbcl` to give it a 4GB heap.
