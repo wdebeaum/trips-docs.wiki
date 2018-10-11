@@ -4,6 +4,12 @@ See also notes for some specific TRIPS systems:
  - [TRIPS STEP System Installation Notes](http://trips.ihmc.us/trac/drum/wiki/TripsStepSystemInstallation)
  - [TRIPS DRUM System Installation Notes](http://trips.ihmc.us/trac/drum/wiki/TripsDrumSystemInstallation)
 
+See also instructions for installing TRIPS using in a virtual machine using the following command:
+
+```git clone http://github.com/mrmechko/vagrant-trips && cd vagrant-trips && vagrant up```
+
+[TRIPS STEP System Vagrant Machine](http://github.com/mrmechko/vagrant-trips)
+
 ## Download Source
 
 We have many different TRIPS systems that include the parser with different settings and other modules. Some of them are:
