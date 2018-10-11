@@ -4,8 +4,8 @@ Work in progress!
 
 ## [General TRIPS System Installation Notes](SystemInstallation)
 
-## Using Texttagger
-See TextTagger documentation at `src/TextTagger/docs/README.xhtml` in any TRIPS checkout.
+## [Using Texttagger](http://trips.ihmc.us/TextTagger/docs/README.xhtml)
+This is also available in any TRIPS checkout at `src/TextTagger/docs/README.xhtml`.
 
 ## [Using and Customizing the Parser](Parsing)
 
