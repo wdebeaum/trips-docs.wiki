@@ -3,6 +3,7 @@
 See also notes for some specific TRIPS systems:
  - [TRIPS STEP System Installation Notes](http://trips.ihmc.us/trac/drum/wiki/TripsStepSystemInstallation)
  - [TRIPS DRUM System Installation Notes](http://trips.ihmc.us/trac/drum/wiki/TripsDrumSystemInstallation)
+ - [TRIPS CABoT System Installation Notes](http://trips.ihmc.us/trac/cabot/wiki/CABoTSystemInstallation)
 
 See also instructions for installing TRIPS using in a virtual machine using the following command:
 
