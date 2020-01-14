@@ -32,18 +32,18 @@ cvs -d $USER@trips.cs.rochester.edu:/p/cvs/trips checkout -P drum
 
 ## WordNetSQL/wn.db note 
 
-Please note that the CVS version downloads the `wn.db` file by default, using a password. The password shouldn't be made public, so it wasn't included in the github repo. So the git version falls back on making `wn.db` from scratch, which may take longer. It also requires an additional download, the [http://wordnet.princeton.edu/glosstag.shtml WordNet tagged gloss corpus].
+Please note that the CVS version downloads the `wn.db` file by default, using a password. The password shouldn't be made public, so it wasn't included in the github repo. So the git version falls back on making `wn.db` from scratch, which may take longer. It also requires an additional download, the [WordNet tagged gloss corpus](http://wordnet.princeton.edu/glosstag.shtml).
 
 # Prerequisites 
 
 You will also need a Lisp implementation (we tend to use SBCL 1.2+) as well as Java (1.7+), Perl, and some other relatively standard development tools. If you're on a Mac, I think XCode gets you most of this.
 
-If you use SBCL, you need to make sure it has multithreading support (the pre-built binaries don't). On the Mac, an easy way to do this is through [http://www.macports.org/ MacPorts], using this command:
+If you use SBCL, you need to make sure it has multithreading support (the pre-built binaries don't). On the Mac, an easy way to do this is through [MacPorts](http://www.macports.org/), using this command:
 ```
 sudo port install sbcl +threads
 ```
 
-You'll also need to get these files from [http://wordnet.princeton.edu/ WordNet], [http://stanfordnlp.github.io/CoreNLP/ Stanford CoreNLP]:
+You'll also need to get these files from [WordNet](http://wordnet.princeton.edu/), [Stanford CoreNLP](http://stanfordnlp.github.io/CoreNLP/):
 
   http://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.bz2
 
@@ -59,7 +59,7 @@ And unpack them in these directories (which you may need to create), respectivel
 /usr/local/share/stanford-corenlp/
 ```
 
-Also get the [http://kmcs.nii.ac.jp/enju/downloads?lang=en Enju parser]. Get the binary package that is appropriate for your platform. You will have to fill out a form. Unpack it in `/usr/local/share/enju/`.
+Also get the [Enju parser](http://kmcs.nii.ac.jp/enju/downloads?lang=en). Get the binary package that is appropriate for your platform. You will have to fill out a form. Unpack it in `/usr/local/share/enju/`.
 
 Also download this file:
 
