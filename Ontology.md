@@ -19,5 +19,4 @@ arguments or features). The nesting of the <ONTTYPE> elements reflects the type 
 
 All of the above are automatically made every night at 1:41 AM (sqrt(2) o'clock), when the URCS-hosted web tools (including the lex/ont browsers) are updated. The automatic update also pushes these files to [mrmechko/flaming-tyrion](https://github.com/mrmechko/flaming-tyrion), after renaming them to replace "::" with "_":
 
-In the past we have also made an OWL/XML version of the ontology, but
-we've been moving away from OWL.
+We also have a new [OWL (Manchester syntax) version of the TRIPS ontology](http://www.cs.rochester.edu/research/trips/lexicon/data/trips-ont.omn). This has the ONT types, their semantic roles, and required semantic features. It has only the ontology, not the lexicon. And unlike previous OWL versions of the TRIPS ontology, it does not include annotations for semantic feature defaults, or other features of LF syntax like indicators and `:start`/`:end` arguments. If you want OWL in XML format (or another format), you can load the Manchester syntax version into Protege and save it in your format of choice.
