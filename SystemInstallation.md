@@ -1,8 +1,8 @@
 # General TRIPS System Installation Notes
 
 See also notes for some specific TRIPS systems:
- - [TRIPS STEP System Installation Notes](http://trips.ihmc.us/trac/drum/wiki/TripsStepSystemInstallation)
- - [TRIPS DRUM System Installation Notes](http://trips.ihmc.us/trac/drum/wiki/TripsDrumSystemInstallation)
+ - [TRIPS STEP System Installation Notes](https://github.com/wdebeaum/trips-docs/wiki/STEP-System-Installation-Notes)
+ - [TRIPS DRUM System Installation Notes](https://github.com/wdebeaum/trips-docs/wiki/DRUM-System-Installation-Notes)
  - [TRIPS CABoT System Installation Notes](http://trips.ihmc.us/trac/cabot/wiki/CABoTSystemInstallation)
 
 See also instructions for installing TRIPS using in a virtual machine using the following command:
